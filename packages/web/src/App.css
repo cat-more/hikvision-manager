@@ -1,0 +1,48 @@
+.logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.logo h2 {
+  color: #fff;
+  margin: 0;
+  font-size: 16px;
+}
+
+.header-content {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.header-content h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.page-title {
+  margin-bottom: 16px;
+}
+
+.page-title h2 {
+  margin: 0;
+  color: #333;
+}
+
+.ant-table-wrapper .ant-table {
+  background: #fff;
+  border-radius: 8px;
+}
+
+.ant-card {
+  border-radius: 8px;
+}
+
+.ant-form-item-label > label {
+  font-weight: 500;
+}

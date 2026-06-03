@@ -1,0 +1,33 @@
+{
+  "name": "hikvision-cli",
+  "version": "1.0.7",
+  "description": "海康威视平台 CLI 工具",
+  "files": ["dist", "skills", "README.md", "LICENSE.md"],
+  "main": "dist/index.js",
+  "bin": {
+    "hikvision-cli": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "hikvision-core-node": "^1.0.0",
+    "hikvision-services": "^1.0.0",
+    "axios": "^1.6.0",
+    "cli-table3": "^0.6.0",
+    "commander": "^11.0.0",
+    "inquirer": "^9.2.0",
+    "yaml": "^2.3.0"
+  },
+  "devDependencies": {
+    "@types/commander": "^2.12.0",
+    "@types/inquirer": "^9.0.0",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "author": "cat-more",
+  "license": "MIT"
+
+}

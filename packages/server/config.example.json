@@ -1,0 +1,27 @@
+{
+  "hikvision": {
+    "host": "127.0.0.1:18443",
+    "appKey": "your_app_key_here",
+    "appSecret": "your_app_secret_here"
+  },
+  "cli": {
+    "outputFormat": "table",
+    "pageSize": 20,
+    "logLevel": "info"
+  },
+  "apiServer": {
+    "port": 3001
+  },
+  "web": {
+    "port": 3030
+  },
+  "manager": {
+    "port": 3001,
+    "corsOrigins": [
+      "192.168.201.115"
+    ]
+  },
+  "auth": {
+    "apiKey": "your_api_key_here"
+  }
+}

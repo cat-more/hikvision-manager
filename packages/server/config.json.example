@@ -1,0 +1,22 @@
+{
+  "apiServer": {
+    "port": 3000
+  },
+  "web": {
+    "port": 3030
+  },
+  "hikvision": {
+    "host": "127.0.0.1:443",
+    "appKey": "2.....5",
+    "appSecret": "U8......XTs"
+  },
+  "manager": {
+    "port": 3001,
+    "corsOrigins": [
+      "127.0.0.1"
+    ]
+  },
+  "auth": {
+    "apiKey": "hk_cli_a8f3e9b2c1d4f6e7h8i9j0k1l2m3n4o6"
+  }
+}

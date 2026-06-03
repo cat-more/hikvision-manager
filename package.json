@@ -1,0 +1,51 @@
+{
+  "name": "hikvision-manager",
+  "version": "1.0.0",
+  "description": "海康威视平台 CLI 管理工具",
+  "private": false,
+  "main": "dist/index.js",
+  "bin": {
+    "hikvision-cli": "dist/index.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "install:all": "npm install",
+    "build:api": "cd packages/api && npm run build",
+    "build:core-node": "cd packages/core-node && npm run build",
+    "build:services": "cd packages/services && npm run build",
+    "build:cli": "cd packages/cli && npm run build",
+    "build:server": "cd packages/server && npm run build",
+    "build:web": "cd packages/web && npm run build",
+    "build:all": "npm run build:api && npm run build:services && npm run build:core-node && npm run build:cli && npm run build:server && npm run build:web",
+    "build:bundle": "node scripts/build-single-package.js",
+    "build": "npm run build:bundle",
+    "dev:cli": "cd packages/cli && npm run dev",
+    "dev:server": "cd packages/server && npm run dev",
+    "dev:web": "cd packages/web && npm run dev"
+  },
+  "prepare": "npm run build",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "dependencies": {},
+  "keywords": [
+    "hikvision",
+    "artemis",
+    "management",
+    "cli"
+  ],
+  "author": "cat-more",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+    ,"esbuild": "^0.19.0"
+    ,"axios": "^1.16.1"
+    ,"cli-table3": "^0.6.0"
+    ,"commander": "^11.0.0"
+    ,"inquirer": "^9.2.0"
+    ,"yaml": "^2.3.0"
+  }
+}
